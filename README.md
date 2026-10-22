@@ -1,4 +1,11 @@
 # incremental-convex-hull
+
+<!-- repo-entrypoint-guide:start -->
+> **Repository context:** The README below documents an upstream JavaScript convex-hull module. Its published badges, license attribution, and sample API belong to that original work; this copy has not independently established current test compatibility.
+> 
+> **Algorithm limits:** The implementation explicitly assumes points in general position and does not handle all degeneracies. Validate duplicate/collinear/co-planar inputs with an appropriate higher-level wrapper.
+<!-- repo-entrypoint-guide:end -->
+
 Computes the convex hull of a collection of points in general position by incremental insertion.  No attempt is made to handle degeneracies. 
 
 This module is meant to be used internally by other modules for calculating convex hulls and Delaunay triangulations.  You probably shouldn't call it directly unless you know what you are doing.  Instead, there will (eventually) be a wrapper over this module that handles all the special cases and correctly generates a convex hull.
